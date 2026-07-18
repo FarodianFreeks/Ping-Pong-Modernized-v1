@@ -19,10 +19,15 @@ A modernised two-player Ping Pong game built with Python's standard `turtle` mod
 | Action | Player 1 | Player 2 |
 
 | Move up | `W` | `↑` |
+
 | Move down | `S` | `↓` |
+
 | Start match | `Space` | `Space` |
+
 | Pause or resume | `P` | `P` |
+
 | Restart match | `R` | `R` |
+
 | Close game | `Esc` | `Esc` |
 
 ## Run in VS Code
